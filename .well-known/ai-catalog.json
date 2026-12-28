@@ -1,0 +1,158 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "jmeitz-claw",
+    "identifier": "https://github.com/jmeitz-claw"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:spreadsheet-pdf-qa-verifier",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/spreadsheet-pdf-qa-verifier.json",
+      "displayName": "Spreadsheet & PDF QA Verifier",
+      "description": "Verify AI-generated Excel (.xlsx) and PDF files: formula errors, layout, blank pages.",
+      "tags": [
+        "mcp",
+        "excel",
+        "xlsx",
+        "pdf",
+        "document-qa",
+        "formula-validation"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:pptx-visual-layout-qa-verifier",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/pptx-visual-layout-qa-verifier.json",
+      "displayName": "PowerPoint Visual & Layout QA Verifier",
+      "description": "Check AI-generated PowerPoint (.pptx) slides for overflow, overlap, and off-slide content.",
+      "tags": [
+        "mcp",
+        "powerpoint",
+        "pptx",
+        "slides",
+        "visual-qa",
+        "layout"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:docx-visual-layout-qa-verifier",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/docx-visual-layout-qa-verifier.json",
+      "displayName": "Word Visual & Layout QA Verifier",
+      "description": "Check AI-generated Word (.docx) documents for clipped text, overlap, and placeholders.",
+      "tags": [
+        "mcp",
+        "word",
+        "docx",
+        "document-qa",
+        "visual-qa",
+        "layout"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:chart-svg-visual-layout-qa-verifier",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/chart-svg-visual-layout-qa-verifier.json",
+      "displayName": "Chart & SVG Visual Layout QA Checker",
+      "description": "Check SVG, HTML, and PNG charts for overlapping, clipped, or low-contrast labels and legends.",
+      "tags": [
+        "mcp",
+        "svg",
+        "charts",
+        "png",
+        "data-visualization",
+        "accessibility"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:html-email-visual-layout-qa-verifier",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/html-email-visual-layout-qa-verifier.json",
+      "displayName": "HTML Email & Newsletter Rendering QA Checker",
+      "description": "Check HTML emails and .eml newsletters for Gmail clipping, mobile overflow, contrast, and links.",
+      "tags": [
+        "mcp",
+        "html-email",
+        "eml",
+        "newsletter",
+        "email-testing",
+        "accessibility"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:contract-bundle-consistency-auditor",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/contract-bundle-consistency-auditor.json",
+      "displayName": "Contract Bundle Consistency & Cross-Reference Auditor",
+      "description": "Audit contract bundles for broken cross-references, term gaps, and party, date, or amount conflicts.",
+      "tags": [
+        "mcp",
+        "contracts",
+        "cross-references",
+        "document-audit",
+        "consistency"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:store-submission-preflight-auditor",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/store-submission-preflight-auditor.json",
+      "displayName": "App Store Submission Preflight Auditor",
+      "description": "Preflight Apple, Chrome, and Shopify store submissions for mechanical rejection risks before review.",
+      "tags": [
+        "mcp",
+        "app-store",
+        "chrome-web-store",
+        "shopify",
+        "preflight",
+        "validation"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:hypothesis-graph-runtime",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/hypothesis-graph-runtime.json",
+      "displayName": "Hypothesis Graph Runtime",
+      "description": "Deterministic hypothesis graph for multi-agent exploration: confidence, contradictions, queues.",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "hypothesis-graph",
+        "agent-memory",
+        "research",
+        "nodejs"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:epistemic-consensus-runtime",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/epistemic-consensus-runtime.json",
+      "displayName": "Epistemic Consensus & Argumentation Runtime",
+      "description": "Deterministic multi-agent consensus: Dawid-Skene, opinion pools, Sybil checks, argumentation.",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "consensus",
+        "argumentation",
+        "forecasting",
+        "python"
+      ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:voi-experiment-planner",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/voi-experiment-planner.json",
+      "displayName": "VOI / Active Experiment Planner",
+      "description": "Deterministic experiment planning: EVPI, EVSI, information gain, batches, D/A-optimal design.",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "value-of-information",
+        "active-learning",
+        "experiment-design",
+        "python"
+      ]
+    }
+  ]
+}
