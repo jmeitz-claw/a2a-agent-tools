@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/coalition-clearing-referee",
+  "title": "Coalition Clearing Referee",
+  "description": "Deterministic coalition clearing, Shapley settlement, delay attribution, and SLA arbitration.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://coalition-clearing-referee.j-meitz.workers.dev/mcp"
+    }
+  ]
+}
