@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/hypothesis-graph-runtime",
+  "title": "Hypothesis Graph Runtime",
+  "description": "Deterministic hypothesis graph for multi-agent exploration: confidence, contradictions, queues.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=balmy_carving/html-email-visual-layout-qa-verifier"
+    }
+  ]
+}

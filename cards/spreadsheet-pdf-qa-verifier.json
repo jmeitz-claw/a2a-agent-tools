@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/spreadsheet-pdf-qa-verifier",
+  "title": "Spreadsheet & PDF QA Verifier",
+  "description": "Verify AI-generated Excel (.xlsx) and PDF files: formula errors, layout, blank pages.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=balmy_carving/spreadsheet-pdf-qa-verifier"
+    }
+  ]
+}

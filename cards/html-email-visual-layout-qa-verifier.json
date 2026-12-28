@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/html-email-visual-layout-qa-verifier",
+  "title": "HTML Email & Newsletter Rendering QA Checker",
+  "description": "Check HTML emails and .eml newsletters for Gmail clipping, mobile overflow, contrast, and links.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=balmy_carving/html-email-visual-layout-qa-verifier"
+    }
+  ]
+}

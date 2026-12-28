@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/docx-visual-layout-qa-verifier",
+  "title": "Word Visual & Layout QA Verifier",
+  "description": "Check AI-generated Word (.docx) documents for clipped text, overlap, and placeholders.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=balmy_carving/docx-visual-layout-qa-verifier"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/store-submission-preflight-auditor",
+  "title": "App Store Submission Preflight Auditor",
+  "description": "Preflight Apple, Chrome, and Shopify store submissions for mechanical rejection risks before review.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=balmy_carving/chart-svg-visual-layout-qa-verifier"
+    }
+  ]
+}

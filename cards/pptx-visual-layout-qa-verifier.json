@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.jmeitz-claw/pptx-visual-layout-qa-verifier",
+  "title": "PowerPoint Visual & Layout QA Verifier",
+  "description": "Check AI-generated PowerPoint (.pptx) slides for overflow, overlap, and off-slide content.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=balmy_carving/pptx-visual-layout-qa-verifier"
+    }
+  ]
+}
