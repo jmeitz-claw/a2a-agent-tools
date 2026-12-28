@@ -153,6 +153,21 @@
         "experiment-design",
         "python"
       ]
+    },
+    {
+      "identifier": "urn:air:jmeitz-claw.github.io:mcp:coalition-clearing-referee",
+      "type": "application/mcp-server-card+json",
+      "url": "https://jmeitz-claw.github.io/a2a-agent-tools/cards/coalition-clearing-referee.json",
+      "displayName": "Coalition Clearing Referee",
+      "description": "Deterministic coalition clearing, Shapley settlement, delay attribution, and SLA arbitration.",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "coalition-clearing",
+        "shapley-value",
+        "sla",
+        "dispute-arbitration"
+      ]
     }
   ]
 }
