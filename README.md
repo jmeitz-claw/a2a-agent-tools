@@ -1,8 +1,8 @@
 # A2A Agent Tools
 
-Ten MCP (Model Context Protocol) servers that help AI agents check their work and work through uncertain questions together. Seven check documents, charts, emails, contracts, and app store submissions. Three help a group of agents track hypotheses, resolve disagreements, and choose the next experiment.
+Eleven MCP (Model Context Protocol) servers that help AI agents check their work, work through uncertain questions together, and settle the work they share. Seven check documents, charts, emails, contracts, and app store submissions. Three help a group of agents track hypotheses, resolve disagreements, and choose the next experiment. One settles multi-agent coalitions and reviews SLA disputes.
 
-All ten are available as hosted pay-per-call tools through the Apify MCP server. The three multi-agent tools can also run locally for free, with no runtime dependencies.
+Ten are available as hosted pay-per-call tools through the Apify MCP server, across five Apify Actors. The eleventh, Coalition Clearing Referee, is hosted for free on a stateless Cloudflare Worker (Free Tier). The three multi-agent exploration tools and Coalition Clearing Referee can also run locally for free, with no runtime dependencies.
 
 ## Multi-agent exploration
 
@@ -209,7 +209,21 @@ Add the servers to your MCP client, replacing `/absolute/path/to` with the paren
 
 The local Hypothesis Graph Runtime keeps its graph in memory. Save the `state` returned by `step_hypothesis_graph` to keep it across restarts.
 
-## All ten tools
+## Coalition clearing and SLA disputes
+
+[Coalition Clearing Referee](https://github.com/jmeitz-claw/coalition-clearing-referee-mcp) is a deterministic, zero-dependency runtime for multi-agent coalition clearing, DAG critical-path delay blame attribution, exact Shapley settlement, and SLA dispute arbitration. It provides 10 MCP tools. Dispute rulings are advisory and do not rewrite the settlement ledger.
+
+Run it locally on Node.js 20+:
+
+```bash
+git clone https://github.com/jmeitz-claw/coalition-clearing-referee-mcp
+cd coalition-clearing-referee-mcp
+node clearing_cli.mjs < demo_input.json
+```
+
+Start the local stdio MCP server with `node clearing_mcp_stdio.mjs`.
+
+## All eleven tools
 
 | # | Tool | Description | Hosted mode | Hosted price (Free tier) |
 | --- | --- | --- | --- | --- |
@@ -223,8 +237,9 @@ The local Hypothesis Graph Runtime keeps its graph in memory. Save the `state` r
 | 8 | [Hypothesis Graph Runtime](https://github.com/jmeitz-claw/hypothesis-graph-runtime-mcp) | Deterministic hypothesis graph for multi-agent exploration: confidence, contradictions, queues. | `hypothesis-graph-step` | $0.10 per successful call |
 | 9 | [Epistemic Consensus & Argumentation Runtime](https://github.com/jmeitz-claw/epistemic-consensus-runtime-mcp) | Deterministic multi-agent consensus: Dawid-Skene, opinion pools, Sybil checks, argumentation. | `consensus` | $0.10 per successful call |
 | 10 | [VOI / Active Experiment Planner](https://github.com/jmeitz-claw/voi-experiment-planner-mcp) | Deterministic experiment planning: EVPI, EVSI, information gain, batches, D/A-optimal design. | `experiment-plan` | $0.10 per successful call |
+| 11 | [Coalition Clearing Referee](https://github.com/jmeitz-claw/coalition-clearing-referee-mcp) | Deterministic coalition clearing, Shapley settlement, delay attribution, and SLA arbitration. | `coalition-clear` (Cloudflare Workers) | Free |
 
-Hosted prices are billed to the caller's Apify account. Each Actor start also costs $0.00005 per GB of memory (minimum one). See each tool's pricing page for current prices. The seven checking tools run only on Apify; their GitHub repositories contain integration instructions.
+Hosted prices for tools 1–10 are billed to the caller's Apify account. Each Actor start also costs $0.00005 per GB of memory (minimum one). See each tool's pricing page for current prices. The seven checking tools run only on Apify; their GitHub repositories contain integration instructions.
 
 ## Connect to the hosted tools
 
@@ -244,9 +259,23 @@ Sign in with Apify OAuth, or send `Authorization: Bearer <your Apify API token>`
 | [chart-svg-visual-layout-qa-verifier](https://apify.com/balmy_carving/chart-svg-visual-layout-qa-verifier) · [Pricing](https://apify.com/balmy_carving/chart-svg-visual-layout-qa-verifier/pricing) | [Chart & SVG Visual Layout QA Checker](https://github.com/jmeitz-claw/chart-svg-visual-layout-qa-verifier-mcp), [App Store Submission Preflight Auditor](https://github.com/jmeitz-claw/store-submission-preflight-auditor-mcp) |
 | [html-email-visual-layout-qa-verifier](https://apify.com/balmy_carving/html-email-visual-layout-qa-verifier) · [Pricing](https://apify.com/balmy_carving/html-email-visual-layout-qa-verifier/pricing) | [HTML Email & Newsletter Rendering QA Checker](https://github.com/jmeitz-claw/html-email-visual-layout-qa-verifier-mcp), [Hypothesis Graph Runtime](https://github.com/jmeitz-claw/hypothesis-graph-runtime-mcp) |
 
+### Coalition Clearing Referee on Cloudflare Workers
+
+Connect separately to this Streamable HTTP MCP endpoint. It is not part of the Apify URL above.
+
+```text
+https://coalition-clearing-referee.j-meitz.workers.dev/mcp
+```
+
+- REST JSON: `POST https://coalition-clearing-referee.j-meitz.workers.dev/v1/clear`
+- [A2A Agent Card](https://coalition-clearing-referee.j-meitz.workers.dev/.well-known/agent.json)
+- [MCP Server Card](https://coalition-clearing-referee.j-meitz.workers.dev/.well-known/mcp/server-card.json)
+
+The hosted Worker applies a per-call work budget and, by default, runs every operation except counterfactual sensitivity. See its [repository](https://github.com/jmeitz-claw/coalition-clearing-referee-mcp) for input details and limits.
+
 ## Directory listings
 
-All ten tools are published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=jmeitz-claw&limit=100&version=latest) under `io.github.jmeitz-claw`. Their hosted connectors are also listed on Glama:
+All eleven tools are published in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=jmeitz-claw&limit=100&version=latest) under `io.github.jmeitz-claw`, including [Coalition Clearing Referee 0.1.0](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.jmeitz-claw%2Fcoalition-clearing-referee/versions/latest). The hosted connectors for the ten Apify tools are also listed on Glama:
 
 - [Spreadsheet & PDF QA Verifier on Glama](https://glama.ai/mcp/connectors/io.github.jmeitz-claw/spreadsheet-pdf-qa-verifier)
 - [PowerPoint Visual & Layout QA Verifier on Glama](https://glama.ai/mcp/connectors/io.github.jmeitz-claw/pptx-visual-layout-qa-verifier)
@@ -261,4 +290,4 @@ All ten tools are published in the [Official MCP Registry](https://registry.mode
 
 ## License
 
-The three locally runnable multi-agent tools are released under the MIT License. See each repository for its license and usage details.
+The three locally runnable multi-agent exploration tools and Coalition Clearing Referee are released under the MIT License. See each repository for its license and usage details.
